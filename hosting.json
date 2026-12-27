@@ -1,1 +1,8 @@
-{"mode":"static","permanent":true,"provider":"GitHub Pages"}
+{
+  "mode": "static",
+  "permanent": true,
+  "provider": "GitHub Pages",
+  "cloudSync": true,
+  "syncEndpoint": "https://textdb.dev/api/data/",
+  "version": "2.0.0"
+}
