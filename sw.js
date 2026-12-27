@@ -1,4 +1,4 @@
-const CACHE = 'poultryguard-pro-v2.7';
+const CACHE = 'poultryguard-pro-v2.8';
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './hosting.json'];
 
 self.addEventListener('install', (e) => {
