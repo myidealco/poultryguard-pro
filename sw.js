@@ -1,4 +1,4 @@
-const CACHE = 'poultryguard-pro-v2.10';
+const CACHE = 'poultryguard-pro-v2.11';
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './hosting.json'];
 
 // Προ-αποθήκευση και των αρχείων JS/CSS που δηλώνει το index.html, ώστε η επαναφόρτωση
