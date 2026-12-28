@@ -1,8 +1,6 @@
-const CACHE = 'poultryguard-pro-v3.0';
+const CACHE = 'poultryguard-pro-v3.1';
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './hosting.json'];
 
-// Προ-αποθήκευση και των αρχείων JS/CSS που δηλώνει το index.html, ώστε η επαναφόρτωση
-// χωρίς σύνδεση να ανοίγει κανονικά την εφαρμογή (πριν έμενε λευκή οθόνη).
 async function precache() {
   const cache = await caches.open(CACHE);
   await cache.addAll(SHELL);
@@ -43,7 +41,6 @@ self.addEventListener('fetch', (e) => {
       })
       .catch(() => caches.match(e.request).then((r) => {
         if (r) return r;
-        // Μόνο για πλοήγηση επιστρέφουμε το index.html· για JS/CSS ποτέ (αλλιώς σφάλμα MIME και λευκή οθόνη).
         if (e.request.mode === 'navigate') return caches.match('./index.html');
         return Response.error();
       }))
