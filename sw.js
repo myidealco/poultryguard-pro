@@ -1,4 +1,4 @@
-const CACHE = 'poultryguard-pro-v3.1';
+const CACHE = 'poultryguard-pro-v3.2';
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './hosting.json'];
 
 async function precache() {
